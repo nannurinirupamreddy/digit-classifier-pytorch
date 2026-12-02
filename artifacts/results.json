@@ -1,0 +1,97 @@
+{
+  "data": {
+    "train": 1257,
+    "val": 270,
+    "test": 270
+  },
+  "models": {
+    "logistic_regression": {
+      "params": 650,
+      "test_accuracy": 0.9741,
+      "test_macro_f1": 0.9737,
+      "errors": 7,
+      "worst_class": {
+        "digit": 8,
+        "f1": 0.898
+      },
+      "top_confusions": [
+        {
+          "true": 8,
+          "predicted": 1,
+          "count": 3
+        },
+        {
+          "true": 1,
+          "predicted": 6,
+          "count": 1
+        },
+        {
+          "true": 6,
+          "predicted": 8,
+          "count": 1
+        }
+      ]
+    },
+    "mlp": {
+      "params": 9610,
+      "best_epoch": 44,
+      "epochs_run": 52,
+      "val_accuracy": 0.9704,
+      "test_accuracy": 0.9741,
+      "test_macro_f1": 0.9742,
+      "errors": 7,
+      "worst_class": {
+        "digit": 8,
+        "f1": 0.902
+      },
+      "top_confusions": [
+        {
+          "true": 8,
+          "predicted": 1,
+          "count": 3
+        },
+        {
+          "true": 0,
+          "predicted": 4,
+          "count": 1
+        },
+        {
+          "true": 1,
+          "predicted": 8,
+          "count": 1
+        }
+      ]
+    },
+    "cnn": {
+      "params": 38282,
+      "best_epoch": 26,
+      "epochs_run": 34,
+      "val_accuracy": 0.9815,
+      "test_accuracy": 0.9852,
+      "test_macro_f1": 0.9847,
+      "errors": 4,
+      "worst_class": {
+        "digit": 8,
+        "f1": 0.92
+      },
+      "top_confusions": [
+        {
+          "true": 6,
+          "predicted": 8,
+          "count": 1
+        },
+        {
+          "true": 8,
+          "predicted": 1,
+          "count": 1
+        },
+        {
+          "true": 8,
+          "predicted": 2,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "served_model": "cnn"
+}
